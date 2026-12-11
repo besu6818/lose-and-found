@@ -4,12 +4,12 @@
   "description": "Lost and Found Management System - REST API",
   "main": "dist/server.js",
   "scripts": {
-    "dev": "node node_modules/ts-node-dev/lib/bin.js --respawn --transpile-only src/server.ts",
-    "build": "node node_modules/typescript/bin/tsc",
+    "dev": "npx ts-node-dev --respawn --transpile-only src/server.ts",
+    "build": "npx tsc",
     "start": "node dist/server.js",
-    "typecheck": "node node_modules/typescript/bin/tsc --noEmit",
-    "seed": "node node_modules/ts-node-dev/lib/bin.js --transpile-only src/utils/seed.ts",
-    "seed:reset": "node node_modules/ts-node-dev/lib/bin.js --transpile-only src/utils/seed.ts --reset"
+    "typecheck": "npx tsc --noEmit",
+    "seed": "npx ts-node-dev --transpile-only src/utils/seed.ts",
+    "seed:reset": "npx ts-node-dev --transpile-only src/utils/seed.ts --reset"
   },
   "license": "MIT",
   "dependencies": {
