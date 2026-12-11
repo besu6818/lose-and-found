@@ -1,0 +1,11 @@
+# Optional AI upgrades. Install only on machines that can afford them.
+#
+# OCR: pytesseract also needs the Tesseract binary on PATH
+#   Windows: winget install UB-Mannheim.TesseractOCR
+#   Debian:  sudo apt install tesseract-ocr
+pytesseract>=0.3.10
+
+# CLIP embeddings (~2 GB download with torch): enables /embed and the
+# clip+heuristic similarity engine.
+# torch>=2.2
+# open-clip-torch>=2.24
